@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NetBlitz</title>
+</head>
+<body>
+    <main>
+        <div id="logo">
+            <div>
+                <h1>NetBlitz</h1>
+                <i class='bx bx-wifi'></i>
+            </div>
+            <p>Know Your Connection</p>
+        </div>
+
+        <div id="meter">
+            <div class="center">
+                <span id="speed">0.0</span>
+                <small>Mbps</small>
+            </div>
+        </div>
+
+        <p id="status" aria-live="polite">Click to test your connection</p>
+
+        <dl>
+            <div><dt>Ping</dt><dd><span id="ping">–</span> ms</dd></div>
+            <div><dt>Download</dt><dd><span id="download">–</span> Mbps</dd></div>
+            <div><dt>Upload</dt><dd><span id="upload">–</span> Mbps</dd></div>
+        </dl>
+
+        <button id="start">Start Test</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
